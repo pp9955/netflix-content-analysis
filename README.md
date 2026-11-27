@@ -1,4 +1,4 @@
-# 🎬 โครงการวิเคราะห์แนวโน้มคอนเทนต์ของ Netflix (Group 7)
+# 🎬 โครงการวิเคราะห์แนวโน้มคอนเทนต์ของ Netflix
 
 โครงการศึกษาและวิเคราะห์แนวโน้มคอนเทนต์บนแพลตฟอร์ม Netflix ครอบคลุมขั้นตอนการทำ **ETL, Data Warehousing (Galaxy Schema), Data Analysis (Python & Pandas)** และการสร้าง **Interactive Dashboard (Power BI)**
 
