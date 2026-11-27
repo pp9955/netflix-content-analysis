@@ -1,0 +1,16 @@
+# Ignore large raw dataset (> 100MB exceeds GitHub limit)
+01_Raw_Data_/title.basics.tsv
+*.tsv
+
+# Python cache & virtualenv
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
